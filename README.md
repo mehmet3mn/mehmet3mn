@@ -1,6 +1,6 @@
 # Merhaba, ben Mehmet Emin
 
-Python, web ve veri analizi projelerimi burada topluyorum.
+Projelerime başlıklar altındaki linklerden erişebilirsiniz.
 
 ## Makine Öğrenmesi ve Görüntü İşleme
 
