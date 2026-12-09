@@ -13,7 +13,7 @@ Projelerime başlıklar altındaki linklerden erişebilirsiniz.
 - [Sınıf Bazlı Quiz](https://github.com/mehmet3mn/sinifbazliquiz) — Sınıfa, derse ve konuya göre quiz üreten FastAPI ve Streamlit uygulaması.
 - [Renk Paleti Oluşturucu](https://github.com/mehmet3mn/ai-color-palette-generator) — Streamlit ile rastgele renk paletleri üreten küçük bir uygulama.
 
-  ## Mobil Uygulamalar
+## Mobil Uygulamalar
 
 - [Ajandam](https://github.com/mehmet3mn/ajandam) — Kotlin ve Jetpack Compose ile geliştirilmiş, çevrimdışı çalışan Android ajandası.
 
