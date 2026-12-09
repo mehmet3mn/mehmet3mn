@@ -7,6 +7,7 @@ Projelerime başlıklar altındaki linklerden erişebilirsiniz.
 - [Futbol Maçında Nesne Tespiti](https://github.com/mehmet3mn/Footbal-players-detection) — YOLOv8 ile oyuncu, kaleci, hakem ve top tespiti.
 - [Akıllı Ekran Görüntüsü](https://github.com/mehmet3mn/akilli-ekrangoruntusu) — Ekran görüntülerindeki yazıyı OCR ile okuyan ve görüntüleri içeriğine göre sınıflandıran Python aracı.
 - [MAVIS CubeSat](https://github.com/mehmet3mn/MAVIS-CubeSat) — Termal video analizi, UDP telemetrisi ve yer istasyonu arayüzü.
+- [SMS Spam Sınıflandırma](https://github.com/mehmet3mn/sms-spam-siniflandirma) — TF-IDF ile İngilizce SMS mesajlarını sınıflandıran ve üç makine öğrenmesi modelini karşılaştıran Python projesi.
 
 ## Web Uygulamaları
 
