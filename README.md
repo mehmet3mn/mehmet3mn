@@ -16,7 +16,11 @@ Projelerime başlıklar altındaki linklerden erişebilirsiniz.
 ## Veri Analizi ve Görselleştirme
 
 - [Wi-Fi Sinyal Isı Haritası](https://github.com/mehmet3mn/wifi-signal-heatmap) — Windows’ta ölçülen Wi-Fi sinyalini kroki üzerinde ısı haritasına dönüştüren Python aracı.
+  
+## SQL ve Veritabanları
 
+- [Emlak Yönetim Sistemi](https://github.com/mehmet3mn/emlak-yonetim-sistemi) — MySQL ile emlak ilanları, müşteri randevuları ve işlem kayıtları.
+  
 ## Algoritmalar
 
 - [Sudoku Çözücü](https://github.com/mehmet3mn/SUDOKU-SOLVER) — 4×4 ve 9×9 Sudoku için Python çözücüleri.
