@@ -1,16 +1,22 @@
-## Hi there 👋
+# Merhaba, ben Mehmet Emin
 
-<!--
-**mehmet3mn/mehmet3mn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python, web ve veri analizi projelerimi burada topluyorum.
 
-Here are some ideas to get you started:
+## Makine Öğrenmesi ve Görüntü İşleme
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Futbol Maçında Nesne Tespiti](https://github.com/mehmet3mn/Footbal-players-detection) — YOLOv8 ile oyuncu, kaleci, hakem ve top tespiti.
+- [Akıllı Ekran Görüntüsü](https://github.com/mehmet3mn/akilli-ekrangoruntusu) — Ekran görüntülerindeki yazıyı OCR ile okuyan ve görüntüleri içeriğine göre sınıflandıran Python aracı.
+- [MAVIS CubeSat](https://github.com/mehmet3mn/MAVIS-CubeSat) — Termal video analizi, UDP telemetrisi ve yer istasyonu arayüzü.
+
+## Web Uygulamaları
+
+- [Sınıf Bazlı Quiz](https://github.com/mehmet3mn/sinifbazliquiz) — Sınıfa, derse ve konuya göre quiz üreten FastAPI ve Streamlit uygulaması.
+- [Renk Paleti Oluşturucu](https://github.com/mehmet3mn/ai-color-palette-generator) — Streamlit ile rastgele renk paletleri üreten küçük bir uygulama.
+
+## Veri Analizi ve Görselleştirme
+
+- [Wi-Fi Sinyal Isı Haritası](https://github.com/mehmet3mn/wifi-signal-heatmap) — Windows’ta ölçülen Wi-Fi sinyalini kroki üzerinde ısı haritasına dönüştüren Python aracı.
+
+## Algoritmalar
+
+- [Sudoku Çözücü](https://github.com/mehmet3mn/SUDOKU-SOLVER) — 4×4 ve 9×9 Sudoku için Python çözücüleri.
