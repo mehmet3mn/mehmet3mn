@@ -27,4 +27,6 @@ Projelerime başlıklar altındaki linklerden erişebilirsiniz.
   
 ## Algoritmalar
 
+- [Java Ürün Numarası Doğrulayıcı](https://github.com/mehmet3mn/java-urun-numarasi-dogrulayici) — 16 basamaklı ürün numaralarının biçimini ve kontrol toplamını denetleyen Java konsol uygulaması.
+
 - [Sudoku Çözücü](https://github.com/mehmet3mn/SUDOKU-SOLVER) — 4×4 ve 9×9 Sudoku için Python çözücüleri.
